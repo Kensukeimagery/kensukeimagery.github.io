@@ -131,6 +131,44 @@ export const projects = [
     download: 'https://github.com/Kensukeimagery/stream-safe-browser/releases/latest/download/stream-safe-browser-windows.zip',
     docs: 'https://github.com/Kensukeimagery/stream-safe-browser#readme',
   },
+  {
+    title: 'Tomei',
+    year: '2026',
+    inDev: true,
+    tagline: {
+      th: 'กล้องฟิล์มในกระเป๋าคุณ',
+      en: 'A film camera in your pocket.',
+    },
+    desc: {
+      th: 'แอปกล้อง Android ที่ให้ภาพถ่ายและวิดีโอมีสีสันแบบฟิล์ม หน้าจอเรียบ หรู ไม่รก กำลังพัฒนาและเตรียมขึ้น Google Play',
+      en: 'An Android camera app that gives photos and video the look of film, in a clean, quiet interface. In development and preparing for Google Play.',
+    },
+    points: {
+      th: [
+        'ฟิล์ม 75 แบบ พร้อมคำอธิบายโทนและงานที่เหมาะกับแต่ละแบบ',
+        'AI ช่วยเล็ง แนะนำองค์ประกอบ ท่าโพส และเลือกฟิล์มให้ตามฉาก ประมวลผลในเครื่อง',
+        'ห้องมืด ภาพที่เพิ่งถ่ายค่อยๆ ขึ้นจากเนกาทีฟเหมือนรอล้างฟิล์มจริง',
+        'วิดีโอพร้อมกันสั่นและสีฟิล์มแบบเดียวกับภาพนิ่ง ไม่มีโฆษณา ภาพไม่ถูกอัปโหลด',
+      ],
+      en: [
+        '75 film looks, each with a short note on its tone and what it suits',
+        'AI framing help for composition, poses and picking a film for the scene, running on the phone',
+        'A darkroom where a fresh photo develops slowly from a negative',
+        'Video with stabilisation and the same film looks as stills. No ads, and your pictures are never uploaded',
+      ],
+    },
+    facts: [
+      { value: '75', label: { th: 'ฟิล์มให้เลือก', en: 'film looks' } },
+      { value: 'Android', label: { th: 'Kotlin · Jetpack Compose', en: 'Kotlin · Jetpack Compose' } },
+      { value: { th: 'ในเครื่อง', en: 'On-device' }, label: { th: 'AI และภาพไม่ถูกอัปโหลด', en: 'AI, nothing uploaded' } },
+    ],
+    note: {
+      th: 'ยังอยู่ระหว่างพัฒนา ยังไม่เปิดให้ดาวน์โหลด และซอร์สโค้ดยังไม่เปิดเผย ภาพหน้าจอมาจากเวอร์ชันทดสอบ',
+      en: 'Still in development: not yet available to download, and the source code is not public. Screenshots are from a test build.',
+    },
+    images: ['proj-tomei-grid', 'proj-tomei-main', 'proj-tomei-editor'],
+    tags: ['Android', 'Kotlin', 'Jetpack Compose', 'CameraX', 'OpenGL ES', 'On-device AI'],
+  },
 ];
 
 // ---------- Japanese (strings in ja.js) ----------

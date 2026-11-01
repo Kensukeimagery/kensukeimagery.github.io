@@ -60,6 +60,7 @@ export const uiJa = {
   pauseSlides: 'スライドショーを一時停止',
   playSlides: 'スライドショーを再開',
   projectFree: '無料・オープンソース',
+  projectDev: '開発中',
   projectDownload: '無料ダウンロード (ZIP)',
   projectDocs: 'マニュアル (PDF)',
   printPng: '画像でダウンロード (PNG)',
@@ -89,7 +90,7 @@ export const uiJa = {
   current: '現在',
   brandsHosted: '担当したブランド',
   projects: '個人プロジェクト',
-  projectsLead: '自分用に作り、無料で公開しているITの趣味プロジェクト',
+  projectsLead: '自分用に作り、みなさんにも使ってもらっているITの趣味プロジェクト',
   viewProject: 'GitHubで見る',
   duties: '担当業務',
   fullTime: '正社員',
@@ -249,6 +250,18 @@ export const projectsJa = [
     note: '自分の画面を友人と共有するための用途で、コンテンツのコピーを目的としたものではありません。Netflixの4K/HDRはこのモードでは再生できず、これまでに検証したのはWindows 11のEdgeのみ。Discordでの実際の結果はユーザーからの報告待ちです。',
     downloadLabel: '無料ダウンロード (Windows)',
     docsLabel: '使い方を読む',
+  },
+  {
+    tagline: 'ポケットの中のフィルムカメラ。',
+    desc: '写真と動画にフィルムの色合いを与える、シンプルで落ち着いた画面のAndroidカメラアプリ。開発中で、Google Playでの公開を準備しています。',
+    points: [
+      'フィルム75種類。それぞれのトーンと向いているシーンの説明つき',
+      'AIが構図やポーズの提案、シーンに合ったフィルム選びを手助け。処理は端末内で行います',
+      '暗室機能。撮ったばかりの写真が、本物のフィルムを現像するようにネガからゆっくり浮かび上がります',
+      '動画も手ぶれ補正と、静止画と同じフィルムの色合いに対応。広告なし、写真はアップロードされません',
+    ],
+    facts: { 0: { label: '選べるフィルム' }, 1: { label: 'Kotlin · Jetpack Compose' }, 2: { value: '端末内', label: 'AIも写真も外部に送信しません' } },
+    note: 'まだ開発中で、ダウンロードはできません。ソースコードも非公開です。スクリーンショットはテスト版のものです。',
   },
 ];
 

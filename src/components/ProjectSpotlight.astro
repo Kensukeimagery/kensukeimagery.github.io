@@ -16,21 +16,21 @@ const points = t(p.points, lang);
     ))}
   </div>
   <div class="spot__body">
-    <div class="spot__meta"><span class="spot__badge">{t(ui.projectFree, lang)}</span><span>{fmtYear(p.year, lang)}</span></div>
+    <div class="spot__meta">{p.inDev ? <span class="badge">{t(ui.projectDev, lang)}</span> : <span class="spot__badge">{t(ui.projectFree, lang)}</span>}<span>{fmtYear(p.year, lang)}</span></div>
     <h3 class="spot__title" translate="no">{p.title}</h3>
     <p class="spot__tagline">{t(p.tagline, lang)}</p>
     <ul class="spot__points">{points.map((x) => <li>{x}</li>)}</ul>
     <dl class="spot__facts">
-      {p.facts.map((f) => <div><dt>{f.value}</dt><dd>{t(f.label, lang)}</dd></div>)}
+      {p.facts.map((f) => <div><dt>{typeof f.value === "object" ? t(f.value, lang) : f.value}</dt><dd>{t(f.label, lang)}</dd></div>)}
     </dl>
-    <div class="spot__cta">
+    {p.url && (<div class="spot__cta">
       <a class="btn" href={p.download} rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>
         {p.downloadLabel ? t(p.downloadLabel, lang) : t(ui.projectDownload, lang)}
       </a>
       <a class="btn btn--ghost" href={p.url} target="_blank" rel="noopener">{t(ui.viewProject, lang)} ↗</a>
       <a class="btn btn--ghost" href={p.docs} target="_blank" rel="noopener">{p.docsLabel ? t(p.docsLabel, lang) : t(ui.projectDocs, lang)} ↗</a>
-    </div>
+    </div>)}
     <p class="spot__note">{t(p.note, lang)}</p>
   </div>
 </article>

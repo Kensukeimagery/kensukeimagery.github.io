@@ -529,6 +529,24 @@
       "h": 330,
       "sm": "/img/proj-ssb-steps-800.webp",
       "lg": "/img/proj-ssb-steps-1600.webp"
+    },
+    "proj-tomei-grid": {
+      "w": 1500,
+      "h": 562,
+      "sm": "/img/proj-tomei-grid-800.webp",
+      "lg": "/img/proj-tomei-grid-1600.webp"
+    },
+    "proj-tomei-main": {
+      "w": 600,
+      "h": 1300,
+      "sm": "/img/proj-tomei-main-800.webp",
+      "lg": "/img/proj-tomei-main-1600.webp"
+    },
+    "proj-tomei-editor": {
+      "w": 620,
+      "h": 1343,
+      "sm": "/img/proj-tomei-editor-800.webp",
+      "lg": "/img/proj-tomei-editor-1600.webp"
     }
   }
 }
