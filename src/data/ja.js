@@ -293,7 +293,7 @@ export const worksJa = {
   spica: { title: 'ヘアモデル', desc: '2026年9月22日にヘアモデルとして施術を受けました' },
   entaku: {
     title: '展覧会コンテンツのメインモデル「อยากอวยให้ทุกครั้ง」',
-    desc: '会場：Palette Artspace（3～4階）、2026年10月14日～11月4日 · 写真は2026年9月18日撮影',
+    desc: '会場：Palette Artspace（3～4階）、2026年10月14日～11月4日 · 写真は2026年9月18日撮影と、会場での様子',
   },
   'live-mc-techland': {
     title: '専属ライブコマースMC',

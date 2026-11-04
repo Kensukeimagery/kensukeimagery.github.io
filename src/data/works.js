@@ -199,8 +199,8 @@ const allWorks = [
     brand: 'ENTAKU EXHIBITION',
     title: { th: 'นักแสดงถ่ายแบบคอนเทนต์นิทรรศการ “อยากอวยให้ทุกครั้ง”', en: 'Featured model — exhibition content “อยากอวยให้ทุกครั้ง”' },
     year: '2026',
-    desc: { th: 'จัดแสดงที่ Palette Artspace ชั้น 3–4 ระหว่างวันที่ 14 ต.ค. – 4 พ.ย. 2569 · ภาพถ่ายเมื่อ 18 ก.ย. 2569', en: 'On show at Palette Artspace, floors 3–4, from 14 October to 4 November 2026 · photos taken on 18 September 2026' },
-    photos: ['work-entaku-1', 'work-entaku-2', 'work-entaku-3', 'work-entaku-4'],
+    desc: { th: 'จัดแสดงที่ Palette Artspace ชั้น 3–4 ระหว่างวันที่ 14 ต.ค. – 4 พ.ย. 2569 · ภาพถ่ายเมื่อ 18 ก.ย. 2569 และภาพบรรยากาศจากงานจริง', en: 'On show at Palette Artspace, floors 3–4, from 14 October to 4 November 2026 · shot on 18 September 2026, plus photos from the show itself' },
+    photos: ['work-entaku-1', 'work-entaku-2', 'work-entaku-3', 'work-entaku-4', 'work-entaku-5', 'work-entaku-6', 'work-entaku-7', 'work-entaku-8'],
   },
   {
     slug: 'persol',

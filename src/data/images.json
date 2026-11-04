@@ -547,6 +547,30 @@
       "h": 1343,
       "sm": "/img/proj-tomei-editor-800.webp",
       "lg": "/img/proj-tomei-editor-1600.webp"
+    },
+    "work-entaku-5": {
+      "w": 1500,
+      "h": 2000,
+      "sm": "/img/work-entaku-5-800.webp",
+      "lg": "/img/work-entaku-5-1600.webp"
+    },
+    "work-entaku-6": {
+      "w": 2000,
+      "h": 1500,
+      "sm": "/img/work-entaku-6-800.webp",
+      "lg": "/img/work-entaku-6-1600.webp"
+    },
+    "work-entaku-7": {
+      "w": 1500,
+      "h": 2000,
+      "sm": "/img/work-entaku-7-800.webp",
+      "lg": "/img/work-entaku-7-1600.webp"
+    },
+    "work-entaku-8": {
+      "w": 1500,
+      "h": 1560,
+      "sm": "/img/work-entaku-8-800.webp",
+      "lg": "/img/work-entaku-8-1600.webp"
     }
   }
 }
