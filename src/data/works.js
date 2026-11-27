@@ -87,8 +87,8 @@ const allWorks = [
     company: 'Techland Technology',
     year: { th: '2024 – ปัจจุบัน', en: '2024 – Present' },
     desc: {
-      th: 'ปัจจุบันเป็น MC ไลฟ์ประจำแบรนด์ Joyroom (สินค้าแกดเจ็ต) และเคยไลฟ์ให้ SAMSONITE, UGREEN, Skechers, POSEE, Qiaodan, AKASO, SOLOEVER และ Bousvclight',
-      en: 'Currently the resident host for Joyroom (gadgets); previously hosted live sales for SAMSONITE, UGREEN, Skechers, POSEE, Qiaodan, AKASO, SOLOEVER and Bousvclight.',
+      th: 'ปัจจุบันเป็น MC ไลฟ์ประจำแบรนด์ NIUMO ก่อนหน้านี้ประจำแบรนด์ Joyroom (สินค้าแกดเจ็ต) และเคยไลฟ์ให้ SAMSONITE, UGREEN, Skechers, POSEE, Qiaodan, AKASO, SOLOEVER, Bousvclight และ MAKESENSE',
+      en: 'Currently the resident host for NIUMO; before that for Joyroom (gadgets). Previously hosted live sales for SAMSONITE, UGREEN, Skechers, POSEE, Qiaodan, AKASO, SOLOEVER, Bousvclight and MAKESENSE.',
     },
     media: [
       { type: 'tiktok', user: 'joyroom.th1', id: '7694454879389043989', shop: true, label: { th: 'ไลฟ์ JOYROOM · แคมเปญ 10.10', en: 'JOYROOM live · 10.10 sale' } },

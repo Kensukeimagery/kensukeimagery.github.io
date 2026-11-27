@@ -118,7 +118,7 @@ export const personJa = {
   roles: ['ライブコマースMC', '広告タレント', 'イベントMC'],
   intro: 'ITと営業のバックグラウンドを持つライブコマースMC・広告タレント。ライフスタイル、ファッション、ガジェットのブランドの商品を、しっかりとした理解をもとに魅力的に紹介します。',
   about: [
-    '現在はTechland Technology (Thailand)に所属するライブコマースMCとして、Joyroom、Samsonite、UGREEN、Skechersなどのブランドのライブ販売を担当し、ブランドCMにも出演しています。',
+    '現在はTechland Technology (Thailand)に所属するライブコマースMCとして、NIUMO、Joyroom、Samsonite、UGREEN、Skechersなどのブランドのライブ販売を担当し、ブランドCMにも出演しています。',
     '情報技術の知識と、店頭販売からB2Bの案件入札まで幅広い営業経験があるため、技術的な製品も分かりやすく説明し、視聴者の反応を読み取りながら販売につなげます。',
     'オフの日は、フィルム写真、音楽、読書を楽しんでいます。',
   ],
@@ -134,7 +134,7 @@ export const expJa = {
   'Techland Technology (Thailand) Co., Ltd.': {
     role: 'ライブ配信MC',
     note: '会社からお声がけいただき、最も得意とする営業とライブの仕事に復帰',
-    points: ['現在はJOYROOM（ガジェット）の専属ライブホスト', 'SAMSONITE、TECNO Mobile、POSEEのCMにタレントとして出演'],
+    points: ['現在はNIUMOの専属ライブホスト（以前はJOYROOM、ガジェット）', 'SAMSONITE、TECNO Mobile、POSEEのCMにタレントとして出演'],
   },
   'ARA COFFEE (Lasalle 52)': { role: 'バリスタ' },
   'Phokhawadee Coffee and Bar (De Bottan Bangna branch)': { role: 'バリスタ', note: 'いつか自分のカフェを開くため、バリスタの技術を磨いています' },
@@ -297,7 +297,7 @@ export const worksJa = {
   },
   'live-mc-techland': {
     title: '専属ライブコマースMC',
-    desc: '現在はJoyroom（ガジェット）の専属ホスト。これまでSAMSONITE、UGREEN、Skechers、POSEE、Qiaodan、AKASO、SOLOEVER、Bousvclightのライブ販売も担当しました。',
+    desc: '現在はNIUMOの専属ホスト。その前はJoyroom（ガジェット）を担当し、SAMSONITE、UGREEN、Skechers、POSEE、Qiaodan、AKASO、SOLOEVER、Bousvclight、MAKESENSEのライブ販売も担当しました。',
     labels: ['JOYROOM ライブ・10.10セール', 'JOYROOM ライブ・商品紹介', 'ライブ例 1', 'ライブ例 2'],
   },
   'giga-live': { title: 'ライブコマースMC（契約）', desc: '契約期間：2026年8月1日～12月31日' },

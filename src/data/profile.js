@@ -19,12 +19,12 @@ export const person = {
   },
   about: {
     th: [
-      'ปัจจุบันเป็นพิธีกรไลฟ์สดประจำบริษัท เทคแลนด์ เทคโนโลยี (ประเทศไทย) ดูแลการไลฟ์ขายสินค้าให้แบรนด์อย่าง Joyroom, Samsonite, UGREEN และ Skechers รวมถึงร่วมงานในฐานะนักแสดงโฆษณา',
+      'ปัจจุบันเป็นพิธีกรไลฟ์สดประจำบริษัท เทคแลนด์ เทคโนโลยี (ประเทศไทย) ดูแลการไลฟ์ขายสินค้าให้แบรนด์อย่าง NIUMO, Joyroom, Samsonite, UGREEN และ Skechers รวมถึงร่วมงานในฐานะนักแสดงโฆษณา',
       'ด้วยพื้นฐานสายเทคโนโลยีสารสนเทศและประสบการณ์งานขายทั้งหน้าร้านและโครงการ B2B ทำให้อธิบายสินค้าเชิงเทคนิคได้ชัดเจน เข้าใจลูกค้า และปิดการขายได้จริง',
       'นอกเวลางาน ชอบถ่ายภาพด้วยกล้องฟิล์ม ฟังเพลง และอ่านหนังสือ',
     ],
     en: [
-      'Currently a full-time live commerce MC at Techland Technology (Thailand), hosting live sales for brands such as Joyroom, Samsonite, UGREEN and Skechers, and appearing in brand commercials.',
+      'Currently a full-time live commerce MC at Techland Technology (Thailand), hosting live sales for brands such as NIUMO, Joyroom, Samsonite, UGREEN and Skechers, and appearing in brand commercials.',
       'A background in information technology and hands-on sales, from retail floors to B2B project bidding, lets him explain technical products clearly, read the audience and close the sale.',
       'Off camera, he shoots film photography, listens to music and reads.',
     ],
@@ -82,7 +82,7 @@ export const highlights = [
 
 // แบรนด์ที่เคยร่วมงาน (ถ้ามีโลโก้ใน logos.js จะแสดงเป็นโลโก้ ไม่มีจะแสดงเป็นตัวอักษร)
 export const brands = [
-  'SAMSONITE', 'TECNO', 'JOYROOM', 'UGREEN', 'SKECHERS', 'POSEE', 'QIAODAN', 'AKASO',
+  'SAMSONITE', 'TECNO', 'NIUMO', 'JOYROOM', 'MAKESENSE', 'UGREEN', 'SKECHERS', 'POSEE', 'QIAODAN', 'AKASO',
   'SOLOEVER', 'BOUSVCLIGHT', 'CIMB THAI', 'DEVAS IPASON', 'IT CITY', 'RAZER', 'THERMALTAKE', 'EPOS', 'PERSOL', 'FBT', 'SMILEYHOUND', 'EVEREST',
 ];
 
@@ -106,10 +106,10 @@ export const experience = [
     start: '2024-02-15', end: null,
     note: { th: 'บริษัทติดต่อมาชวนร่วมงาน จึงกลับสู่สายงานขายและไลฟ์ที่ถนัด', en: 'Approached by the company to return to the sales and live work I do best' },
     // แบรนด์ที่ไลฟ์ เรียงจากแบรนด์แรก → แบรนด์ปัจจุบัน (ตัวสุดท้าย = ปัจจุบัน)
-    brands: ['POSEE', 'UGREEN', 'Bousvclight', 'Qiaodan', 'AKASO', 'SOLOEVER', 'Skechers', 'JOYROOM'],
+    brands: ['POSEE', 'UGREEN', 'Bousvclight', 'Qiaodan', 'AKASO', 'SOLOEVER', 'Skechers', 'JOYROOM', 'MAKESENSE', 'NIUMO'],
     points: {
-      th: ['ปัจจุบันเป็นพิธีกรไลฟ์ประจำแบรนด์ JOYROOM (สินค้าแกดเจ็ต)', 'นักแสดงโฆษณา SAMSONITE, TECNO Mobile และ POSEE'],
-      en: ['Currently the resident live host for JOYROOM (gadgets)', 'Commercial talent for SAMSONITE, TECNO Mobile and POSEE'],
+      th: ['ปัจจุบันเป็นพิธีกรไลฟ์ประจำแบรนด์ NIUMO (ก่อนหน้านี้ JOYROOM)', 'นักแสดงโฆษณา SAMSONITE, TECNO Mobile และ POSEE'],
+      en: ['Currently the resident live host for NIUMO (previously JOYROOM, gadgets)', 'Commercial talent for SAMSONITE, TECNO Mobile and POSEE'],
     },
   },
   // ---- พาร์ทไทม์ ช่วงหลังออกจาก Devas IPASON ก่อนเข้า Techland (เรียงใหม่ → เก่า) ----
