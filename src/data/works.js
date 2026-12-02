@@ -87,8 +87,8 @@ const allWorks = [
     company: 'Techland Technology',
     year: { th: '2024 – ปัจจุบัน', en: '2024 – Present' },
     desc: {
-      th: 'ปัจจุบันเป็น MC ไลฟ์ประจำแบรนด์ NIUMO ก่อนหน้านี้ประจำแบรนด์ Joyroom (สินค้าแกดเจ็ต) และเคยไลฟ์ให้ SAMSONITE, UGREEN, Skechers, POSEE, Qiaodan, AKASO, SOLOEVER, Bousvclight และ MAKESENSE',
-      en: 'Currently the resident host for NIUMO; before that for Joyroom (gadgets). Previously hosted live sales for SAMSONITE, UGREEN, Skechers, POSEE, Qiaodan, AKASO, SOLOEVER, Bousvclight and MAKESENSE.',
+      th: 'ปัจจุบันเป็น MC ไลฟ์ประจำแบรนด์ NIUMO (ที่ชาร์จและสายชาร์จโทรศัพท์) ก่อนหน้านี้ประจำแบรนด์ Joyroom (สินค้าแกดเจ็ต) และเคยไลฟ์ให้ SAMSONITE, UGREEN, Skechers, POSEE, Qiaodan, AKASO, SOLOEVER, Bousvclight และ MAKESENSE (ผลิตภัณฑ์จัดแต่งทรงผม)',
+      en: 'Currently the resident host for NIUMO (phone chargers and charging cables); before that for Joyroom (gadgets). Previously hosted live sales for SAMSONITE, UGREEN, Skechers, POSEE, Qiaodan, AKASO, SOLOEVER, Bousvclight and MAKESENSE (hair styling products).',
     },
     media: [
       { type: 'tiktok', user: 'joyroom.th1', id: '7694454879389043989', shop: true, label: { th: 'ไลฟ์ JOYROOM · แคมเปญ 10.10', en: 'JOYROOM live · 10.10 sale' } },
@@ -135,7 +135,11 @@ const allWorks = [
     title: { th: 'พิธีกรไลฟ์ขายสินค้า แนะนำโปรโมชั่นและกิจกรรม', en: 'Live sales host — promotions & campaigns' },
     company: 'Devas IPASON',
     year: '2023',
-    media: [{ type: 'image', src: 'work-ipason-live', label: { th: 'ก่อนขึ้นไลฟ์', en: 'Before going live' } }],
+    desc: { th: 'ไลฟ์ขายอุปกรณ์คอมพิวเตอร์และเกมมิ่งเกียร์บน TikTok', en: 'Live selling computer hardware and gaming gear on TikTok.' },
+    media: [
+      { type: 'image', src: 'work-ipason-live', label: { th: 'ก่อนขึ้นไลฟ์', en: 'Before going live' } },
+      { type: 'image', src: 'work-ipason-live-2', label: { th: 'ขณะไลฟ์', en: 'On air' } },
+    ],
   },
   {
     slug: 'ipason-short',

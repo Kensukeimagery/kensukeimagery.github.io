@@ -571,6 +571,12 @@
       "h": 1560,
       "sm": "/img/work-entaku-8-800.webp",
       "lg": "/img/work-entaku-8-1600.webp"
+    },
+    "work-ipason-live-2": {
+      "w": 738,
+      "h": 1290,
+      "sm": "/img/work-ipason-live-2-800.webp",
+      "lg": "/img/work-ipason-live-2-1600.webp"
     }
   }
 }

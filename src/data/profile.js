@@ -108,8 +108,8 @@ export const experience = [
     // แบรนด์ที่ไลฟ์ เรียงจากแบรนด์แรก → แบรนด์ปัจจุบัน (ตัวสุดท้าย = ปัจจุบัน)
     brands: ['POSEE', 'UGREEN', 'Bousvclight', 'Qiaodan', 'AKASO', 'SOLOEVER', 'Skechers', 'JOYROOM', 'MAKESENSE', 'NIUMO'],
     points: {
-      th: ['ปัจจุบันเป็นพิธีกรไลฟ์ประจำแบรนด์ NIUMO (ก่อนหน้านี้ JOYROOM)', 'นักแสดงโฆษณา SAMSONITE, TECNO Mobile และ POSEE'],
-      en: ['Currently the resident live host for NIUMO (previously JOYROOM, gadgets)', 'Commercial talent for SAMSONITE, TECNO Mobile and POSEE'],
+      th: ['ปัจจุบันเป็นพิธีกรไลฟ์ประจำแบรนด์ NIUMO (แกดเจ็ต) ก่อนหน้านี้ JOYROOM', 'นักแสดงโฆษณา SAMSONITE, TECNO Mobile และ POSEE'],
+      en: ['Currently the resident live host for NIUMO (gadgets), previously JOYROOM', 'Commercial talent for SAMSONITE, TECNO Mobile and POSEE'],
     },
   },
   // ---- พาร์ทไทม์ ช่วงหลังออกจาก Devas IPASON ก่อนเข้า Techland (เรียงใหม่ → เก่า) ----
