@@ -240,6 +240,20 @@ export const education = [
 
 export const awards = [
   {
+    // ยังไม่ทราบปีที่ได้รับ — ใส่ year เมื่อเจ้าของยืนยัน
+    title: { th: 'รางวัลแต่งกายยอดเยี่ยม สำหรับพิธีกร/ผู้ไลฟ์สด', en: 'Best Costume Award — Host / Live Host' },
+    event: { th: 'รางวัลภายในบริษัท Techland Technology', en: 'Company award, Techland Technology' },
+    short: 'Techland',
+    shortTitle: { th: 'รางวัลแต่งกายยอดเยี่ยม (ไลฟ์โฮสต์)', en: 'Best Costume Award (Live Host)' },
+    image: 'award-costume',
+    portrait: true,
+    problem: {
+      th: 'มอบให้ผู้ที่เสนอชื่อเข้าชิงด้วยตนเอง พร้อมแสดงผลงานการแต่งกายที่โดดเด่น',
+      en: 'Awarded to a self-nominated entrant who presented outstanding styling.',
+    },
+    results: { th: ['ได้รับรางวัล (มีรางวัลเดียว)'], en: ['Winner (single award)'] },
+  },
+  {
     year: '2019',
     title: { th: 'Bangna Print Service — ระบบพิมพ์เอกสารบริการตนเอง', en: 'Bangna Print Service — self-service document printing system' },
     event: { th: 'Thailand Innovation · ประเภทนวัตกรรมซอฟต์แวร์และระบบสมองกลฝังตัว', en: 'Thailand Innovation · Software & Embedded System Innovation' },

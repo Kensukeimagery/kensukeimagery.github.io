@@ -104,8 +104,8 @@ const intern = experience.filter((e) => e.group === 'intern');
     .edu b { display: block; font-weight: 500; font-size: 9pt; }
     .edu span { display: block; font-size: 8.4pt; color: var(--ink-2); }
     .edu + .edu { margin-top: 2.4mm; }
-    .award { font-size: 8.5pt; line-height: 1.5; break-inside: avoid; }
-    .award + .award { margin-top: 2.4mm; }
+    .award { font-size: 8.2pt; line-height: 1.38; break-inside: avoid; }
+    .award + .award { margin-top: 1.4mm; }
     .award b { font-weight: 500; }
     .award .meta { color: var(--gold); font-size: 7.8pt; }
     .foot { margin-top: 6mm; padding-top: 3mm; border-top: .25mm solid var(--rule); font-size: 7.6pt; color: var(--ink-2); display: flex; justify-content: space-between; }
@@ -219,6 +219,7 @@ const intern = experience.filter((e) => e.group === 'intern');
         <div>
           <h2>{t(ui.awards, lang)}</h2>
           {awards.map((a) => (
+            a.short ? <div class="award"><b>{t(a.shortTitle, lang)}</b> <span class="meta">· {a.short}</span></div> :
             <div class="award">
               <div class="meta">{fmtYear(a.year, lang)} · Thailand Innovation</div>
               <b>{t(a.title, lang)}</b>

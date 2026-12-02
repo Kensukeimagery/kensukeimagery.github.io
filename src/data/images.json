@@ -577,6 +577,12 @@
       "h": 1290,
       "sm": "/img/work-ipason-live-2-800.webp",
       "lg": "/img/work-ipason-live-2-1600.webp"
+    },
+    "award-costume": {
+      "w": 142,
+      "h": 201,
+      "sm": "/img/award-costume-800.webp",
+      "lg": "/img/award-costume-1600.webp"
     }
   }
 }

@@ -188,14 +188,14 @@ const isNow = (e) => e.start && (e.end === null || (e.end && e.end >= today && e
           {awards.map((a) => {
             const im = a.image ? workImg(a.image) : null;
             return (
-              <div class={`card award reveal${im ? ' award--img' : ''}`}>
+              <div class={`card award reveal${im ? ' award--img' : ''}${a.portrait ? ' award--portrait' : ''}`}>
                 {im && (
                   <button type="button" class="award__photo no-print" data-lb={im.lg} data-lb-group="awards" data-lb-cap={t(a.title, lang)} aria-label={t(a.title, lang)}>
                     <img src={im.sm} alt="" loading="lazy" decoding="async" width={im.w} height={im.h} />
                   </button>
                 )}
                 <div class="award__body">
-                  <div class="tl__when">{fmtYear(a.year, lang)} · {t(a.event, lang)}</div>
+                  <div class="tl__when">{a.year && `${fmtYear(a.year, lang)} · `}{t(a.event, lang)}</div>
                   <h3>{t(a.title, lang)}</h3>
                   {a.problem && <p class="award__problem no-print">{t(a.problem, lang)}</p>}
                   <div class="award__results">{t(a.results, lang).map((r) => <span>{r}</span>)}</div>
@@ -208,7 +208,7 @@ const isNow = (e) => e.start && (e.end === null || (e.end && e.end >= today && e
                   )}
                   {a.stack && <p class="award__team no-print">{t(a.stack, lang)}</p>}
                   {a.team && <p class="award__team no-print">{t(a.team, lang)}</p>}
-                  <a class="link-arrow no-print" href={a.url} target="_blank" rel="noopener">{t(ui.references, lang)} ↗</a>
+                  {a.url && <a class="link-arrow no-print" href={a.url} target="_blank" rel="noopener">{t(ui.references, lang)} ↗</a>}
                 </div>
               </div>
             );

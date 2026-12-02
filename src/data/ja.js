@@ -165,6 +165,7 @@ export const eduJa = [
 ];
 
 export const awardsJaExtra = [
+  {},
   {
     event: 'Thailand Innovation・ソフトウェア＆組み込みシステム部門',
     team: '学生チームの作品（バンナー商業カレッジ・ディプロマ課程）',
@@ -181,6 +182,7 @@ export const awardsJaExtra = [
 ];
 
 export const awardsJa = [
+  { title: 'ベストコスチューム賞（司会者・ライブ配信者部門）', shortTitle: 'ベストコスチューム賞', event: 'Techland Technology 社内表彰', problem: '自らエントリーし、優れた着こなしを披露した人に贈られる賞です。', results: ['受賞（1名のみ）'] },
   { title: 'Bangna Print Service — セルフサービス式の文書印刷システム', event: 'Thailand Innovation・生活の質を高める発明部門', results: ['県大会 優勝', '中部地方大会 優秀賞（銀）'] },
   { title: '自動物干しシステム', event: 'Thailand Innovation・生活の質を高める発明部門', results: ['入賞'] },
 ];
