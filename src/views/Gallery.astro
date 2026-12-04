@@ -6,7 +6,7 @@ import { portraits, film, srcset } from '../data/img.js';
 const { lang } = Astro.props;
 const albums = [
   { id: 'portraits', title: ui.portraits, lead: ui.portraitsLead, items: portraits.map((p) => ({ ...p, cap: person.nameEn })) },
-  { id: 'film', title: ui.film, lead: ui.filmLead, items: film.map((f) => ({ ...f, cap: `${f.camera} · ${f.stock}` })) },
+  { id: 'film', title: ui.film, lead: ui.filmLead, link: { label: ui.filmMore, url: 'https://www.lomography.com/homes/suthat55' }, items: film.map((f) => ({ ...f, cap: `${f.camera} · ${f.stock}` })) },
 ];
 ---
 <Layout lang={lang} page="gallery" title={t(ui.galleryTitle, 'en')}>
@@ -29,6 +29,7 @@ const albums = [
       {albums.map((a, i) => (
         <div role="tabpanel" id={`panel-${a.id}`} aria-labelledby={`tab-${a.id}`} hidden={i !== 0}>
           <p class="lead" style="margin-top:28px">{t(a.lead, lang)}</p>
+          {a.link && <p><a class="link-arrow" href={a.link.url} target="_blank" rel="noopener">{t(a.link.label, lang)} ↗</a></p>}
           <div class="masonry">
             {a.items.map((im, j) => (
               <button type="button" class="reveal" style={`--d:${(j % 3) * 0.06}s`} data-lb={im.lg} data-lb-group={a.id} data-lb-cap={im.cap}>

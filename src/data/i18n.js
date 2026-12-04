@@ -116,6 +116,7 @@ export const ui = {
   film: { th: 'Film Photography', en: 'Film Photography' },
   portraitsLead: { th: 'ภาพโปรไฟล์และภาพถ่ายแฟชั่น', en: 'Profile and fashion portraits' },
   filmLead: { th: 'งานอดิเรก — ถ่ายด้วยกล้องฟิล์ม', en: 'A hobby — shot on film' },
+  filmMore: { th: 'ดูรูปฟิล์มเพิ่มเติมบน Lomography', en: 'More film photos on Lomography' },
   contactTitle: { th: 'ร่วมงานกับเคน', en: 'Work with Ken' },
   contactLead: {
     th: 'รับงานแสดง อีเวนต์ พิธีกร/MC ไลฟ์ขายของ และนายแบบ รวมถึงบริการซ่อม ดูแล อัปเกรด และประกอบคอม — ทักมาคุยรายละเอียดได้เลย',

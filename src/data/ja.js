@@ -69,6 +69,7 @@ export const uiJa = {
   film: 'フィルム写真',
   portraitsLead: 'プロフィール写真とファッションポートレート',
   filmLead: '趣味のフィルム写真',
+  filmMore: 'Lomographyでフィルム写真をもっと見る',
   contactTitle: 'ケンと一緒にお仕事を',
   contactLead: '演技、イベント、司会（MC）、ライブコマース、モデルのご依頼を承ります。パソコンの修理・アップグレード・自作PCのご相談も可能です。お気軽にご連絡ください。',
   dm: 'Instagramでメッセージ',
